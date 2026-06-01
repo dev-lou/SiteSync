@@ -18,7 +18,7 @@
     "build": "vite build"
   },
   "dependencies": {
-    "vue": "^3.5.0",
+    "vue": "^3.5.35",
     "convex": "^1.22.0",
     "leaflet": "^1.9.0",
     "@sitesync/convex-vue-client": "workspace:*"
