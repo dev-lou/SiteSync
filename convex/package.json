@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "@types/node": "^22.19.19",
-    "pdfjs-dist": "^5.7.284",
+    "pdfjs-dist": "^6.0.227",
     "typescript": "^5.8.0"
   }
 }
