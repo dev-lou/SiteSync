@@ -19,7 +19,7 @@
     "@sitesync/inspection-form": "workspace:*",
     "@sitesync/kanban-board": "workspace:*",
     "@sitesync/safety-heatmap": "workspace:*",
-    "better-auth": "^1.6.9",
+    "better-auth": "^1.6.13",
     "bits-ui": "^1.0.0",
     "chart.js": "^4.5.1",
     "clsx": "^2.1.0",
